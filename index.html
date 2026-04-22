@@ -1,0 +1,1663 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carlos Projetista</title>
+  <meta name="description" content="Carlos Projetista — referência em estofados de alta qualidade em Nova Granada/SP. Móveis tradicionais, articulados, reclináveis, elétricos e motorizados. Produção própria com entrega em até 200 km desde 2013.">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="pt-BR">
+  <meta name="author" content="Carlos Projetista">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Carlos Projetista">
+  <meta property="og:description" content="Referência em estofados de alta qualidade em Nova Granada/SP. Móveis tradicionais, articulados, reclináveis, elétricos e motorizados desde 2013.">
+  <meta property="og:image" content="./1775902670366_4d4d85db_cf2e_4e8c_8f14_4079076420ae.jpeg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://carlosprojetista.com.br">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Carlos Projetista">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Carlos Projetista">
+  <meta name="twitter:description" content="Referência em estofados de alta qualidade em Nova Granada/SP desde 2013.">
+  <meta name="twitter:image" content="./1775902670366_4d4d85db_cf2e_4e8c_8f14_4079076420ae.jpeg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="./logo-favicon.png">
+  <link rel="apple-touch-icon" href="./logo-favicon.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* =============================
+       VARIÁVEIS & RESET
+    ============================= */
+    :root {
+      --laranja:       #E8731A;
+      --laranja-claro: #F59340;
+      --laranja-escuro:#C45C0E;
+      --preto:         #111111;
+      --carvao:        #1E1E1E;
+      --carvao2:       #2A2A2A;
+      --branco:        #FFFFFF;
+      --branco-quente: #FFF8F2;
+      --fundo-sec:     #F7F2EC;
+      --cinza-claro:   #E8DDD4;
+      --cinza:         #888888;
+      --texto:         #222222;
+      --texto-leve:    #666666;
+      --header-h:      76px;
+      --ease:          cubic-bezier(.4,0,.2,1);
+      --t:             .3s;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: 'Barlow', sans-serif;
+      color: var(--texto);
+      background: var(--branco);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* =============================
+       UTILITÁRIOS
+    ============================= */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 28px; }
+
+    .label-sec {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+      color: var(--laranja);
+      margin-bottom: 14px;
+    }
+    .label-sec::before {
+      content: '';
+      width: 24px; height: 2px;
+      background: var(--laranja);
+    }
+
+    /* Reveal on scroll */
+    .rev {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .75s var(--ease), transform .75s var(--ease);
+    }
+    .rev.on { opacity: 1; transform: none; }
+
+    /* =============================
+       HEADER
+    ============================= */
+    #header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 1000;
+      height: var(--header-h);
+      transition: background var(--t) var(--ease), box-shadow var(--t) var(--ease);
+    }
+    #header.solid {
+      background: var(--preto);
+      box-shadow: 0 2px 24px rgba(0,0,0,.45);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+      gap: 24px;
+      padding-top: 10px;
+      padding-bottom: 10px;
+    }
+
+    /* Logo */
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      flex-shrink: 0;
+    }
+    .logo-wrap img {
+      width: 46px; height: 46px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid rgba(232,115,26,.4);
+    }
+    .logo-texts { display: flex; flex-direction: column; line-height: 1.15; }
+    .logo-texts strong {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--branco);
+    }
+    .logo-texts small {
+      font-size: .65rem;
+      font-weight: 600;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--laranja);
+    }
+
+    /* Nav desktop */
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+    .nav-desktop a {
+      font-size: .82rem;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.75);
+      transition: color var(--t);
+      position: relative;
+      padding-bottom: 3px;
+    }
+    .nav-desktop a::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 0; height: 2px;
+      background: var(--laranja);
+      transition: width var(--t) var(--ease);
+    }
+    .nav-desktop a:hover { color: var(--branco); }
+    .nav-desktop a:hover::after { width: 100%; }
+
+    .nav-cta {
+      background: var(--laranja);
+      color: var(--branco) !important;
+      padding: 8px 22px;
+      border-radius: 5px;
+      font-size: .82rem !important;
+      font-weight: 700 !important;
+      transition: background var(--t) !important;
+      display: flex;
+      align-items: center;
+    }
+    .nav-cta:hover { background: var(--laranja-escuro) !important; }
+    .nav-cta::after { display: none !important; }
+
+    .nav-home {
+      color: var(--laranja) !important;
+      font-weight: 700 !important;
+      border-bottom: 2px solid transparent;
+      transition: border-bottom var(--t), color var(--t);
+      padding-bottom: 2px;
+    }
+    .nav-home:hover { border-bottom: 2px solid var(--laranja); }
+    .nav-home::after { display: none !important; }
+
+    /* Hamburger */
+    .burger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 6px;
+    }
+    .burger span {
+      display: block;
+      width: 24px; height: 2px;
+      background: var(--branco);
+      border-radius: 2px;
+      transition: transform var(--t), opacity var(--t);
+    }
+    .burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .burger.open span:nth-child(2) { opacity: 0; }
+    .burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile nav drawer */
+    .nav-mobile {
+      position: fixed;
+      top: var(--header-h);
+      inset-inline: 0;
+      background: var(--preto);
+      padding: 20px 28px 32px;
+      display: none;
+      flex-direction: column;
+      gap: 4px;
+      z-index: 999;
+      transform: translateY(-105%);
+      transition: transform .4s var(--ease);
+      border-bottom: 2px solid rgba(232,115,26,.25);
+    }
+    .nav-mobile.open { transform: none; }
+    .nav-mobile a {
+      color: rgba(255,255,255,.8);
+      font-size: .95rem;
+      font-weight: 600;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      padding: 13px 0;
+      border-bottom: 1px solid rgba(255,255,255,.07);
+      transition: color var(--t);
+    }
+    .nav-mobile a:hover { color: var(--laranja); }
+    .nav-mobile .nav-home {
+      color: var(--laranja) !important;
+      font-weight: 700 !important;
+      margin-bottom: 8px;
+    }
+    .nav-mobile a:last-child {
+      color: var(--laranja);
+      border-bottom: none;
+      margin-top: 8px;
+    }
+
+    /* =============================
+       HERO
+    ============================= */
+    #hero {
+      min-height: 100vh;
+      background:
+        linear-gradient(135deg, rgba(17,17,17,.92) 0%, rgba(17,17,17,.85) 50%, rgba(232,115,26,.08) 100%),
+        url('./bg-hero.jpg') center / cover no-repeat;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding-top: var(--header-h);
+    }
+
+    /* Gradiente radial laranja + efeito overlay */
+    #hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 70% 80% at 20% 60%, rgba(232,115,26,.16) 0%, transparent 65%),
+        radial-gradient(ellipse 40% 50% at 75% 15%, rgba(232,115,26,.09) 0%, transparent 55%),
+        radial-gradient(ellipse 100% 100% at 50% 0%, rgba(232,115,26,.04) 0%, transparent 70%);
+      pointer-events: none;
+      animation: heroBgShift 15s ease-in-out infinite;
+    }
+    @keyframes heroBgShift {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 1.05; }
+    }
+
+    /* Linha diagonal decorativa */
+    .hero-diagonal {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .hero-diagonal svg {
+      position: absolute;
+      right: 0; top: 0;
+      height: 100%; width: auto;
+      opacity: .06;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 60px;
+      align-items: center;
+      width: 100%;
+      padding: 80px 0 140px;
+    }
+
+    .hero-text { max-width: 680px; }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: linear-gradient(135deg, var(--laranja) 0%, var(--laranja-escuro) 100%);
+      border: 2px solid var(--branco);
+      border-radius: 100px;
+      padding: 10px 24px;
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--branco);
+      margin-bottom: 28px;
+      animation: deslizaDown .8s var(--ease) both, heroBadgeShine 3s ease-in-out infinite;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(232,115,26,.35);
+      backdrop-filter: blur(10px);
+    }
+    .hero-pill::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,.2) 50%, transparent 70%);
+      transform: rotate(45deg);
+      animation: heroShine 4s ease-in-out infinite;
+    }
+    .hero-pill .pip {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--branco);
+      box-shadow: 0 0 8px rgba(255,255,255,.6), inset 0 0 4px rgba(232,115,26,.4);
+      animation: heroPulse 2s ease-in-out infinite;
+      position: relative;
+      z-index: 1;
+    }
+    @keyframes heroPulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 8px rgba(255,255,255,.6), inset 0 0 4px rgba(232,115,26,.4); }
+      50% { transform: scale(1.3); box-shadow: 0 0 16px rgba(255,255,255,.9), inset 0 0 6px rgba(232,115,26,.6); }
+    }
+    @keyframes heroShine {
+      0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+      100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+    }
+    @keyframes heroBadgeShine {
+      0%, 100% { filter: brightness(1); }
+      50% { filter: brightness(1.15); }
+    }
+
+    #hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3.2rem, 8vw, 6.5rem);
+      font-weight: 900;
+      line-height: 1.0;
+      color: var(--branco);
+      margin-bottom: 22px;
+      animation: deslizaUp .8s .15s var(--ease) both;
+    }
+    #hero h1 em {
+      font-style: normal;
+      color: var(--laranja);
+      display: block;
+    }
+
+    #hero h2 {
+      font-family: 'Barlow', sans-serif;
+      font-size: clamp(.95rem, 2.2vw, 1.2rem);
+      font-weight: 400;
+      color: rgba(255,255,255,.6);
+      max-width: 520px;
+      line-height: 1.75;
+      margin-bottom: 16px;
+      animation: deslizaUp .8s .28s var(--ease) both;
+    }
+
+    .hero-slogan {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: clamp(.9rem, 2vw, 1.1rem);
+      color: rgba(232,115,26,.85);
+      margin-bottom: 44px;
+      animation: deslizaUp .8s .38s var(--ease) both;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      animation: deslizaUp .8s .48s var(--ease) both;
+    }
+
+    .btn-pri {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--laranja);
+      color: var(--branco);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: .9rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: 15px 32px;
+      border-radius: 5px;
+      transition: background var(--t), transform var(--t);
+    }
+    .btn-pri:hover { background: var(--laranja-escuro); transform: translateY(-2px); }
+
+    .btn-sec {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255,255,255,.07);
+      color: var(--branco);
+      border: 1px solid rgba(255,255,255,.25);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: .9rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: 15px 32px;
+      border-radius: 5px;
+      transition: background var(--t), border-color var(--t), transform var(--t);
+    }
+    .btn-sec:hover {
+      background: rgba(255,255,255,.14);
+      border-color: rgba(255,255,255,.5);
+      transform: translateY(-2px);
+    }
+
+    /* Logo ring hero */
+    .hero-logoring {
+      flex-shrink: 0;
+      position: relative;
+      animation: deslizaRight 1s .3s var(--ease) both;
+    }
+    .ring-outer {
+      width: 300px; height: 300px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(232,115,26,.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .ring-outer::before {
+      content: '';
+      position: absolute;
+      inset: 18px;
+      border-radius: 50%;
+      border: 1px solid rgba(232,115,26,.12);
+    }
+    .ring-outer img {
+      width: 200px; height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 0 70px rgba(232,115,26,.22), 0 0 120px rgba(232,115,26,.08);
+    }
+
+    /* Stats bar no fundo do hero */
+    .hero-stats {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      z-index: 3;
+      background: rgba(255,255,255,.04);
+      border-top: 1px solid rgba(255,255,255,.07);
+      animation: deslizaUp .8s .65s var(--ease) both;
+    }
+    .hero-stats-row {
+      display: flex;
+      align-items: stretch;
+    }
+    .stat-item {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 12px;
+      border-right: 1px solid rgba(255,255,255,.07);
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--laranja);
+      line-height: 1;
+    }
+    .stat-lbl {
+      font-size: .7rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.4);
+      margin-top: 5px;
+      text-align: center;
+    }
+
+    /* =============================
+       SOBRE
+    ============================= */
+    #sobre {
+      padding: 104px 0;
+      background: linear-gradient(rgba(255,248,242,0.92), rgba(255,248,242,0.92)), url('./bg-hero.jpg') center/cover no-repeat;
+    }
+    .sobre-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+
+    .sobre-esq h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 4vw, 2.9rem);
+      font-weight: 700;
+      line-height: 1.18;
+      color: var(--preto);
+      margin-bottom: 24px;
+    }
+    .sobre-esq p {
+      font-size: 1rem;
+      color: var(--texto-leve);
+      line-height: 1.85;
+      margin-bottom: 18px;
+    }
+    .sobre-esq p strong { color: var(--laranja); font-weight: 700; }
+    .sobre-esq p:last-of-type { margin-bottom: 0; }
+
+    .destaque-box {
+      margin-top: 36px;
+      padding: 22px 24px;
+      background: var(--carvao);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+    .destaque-icon {
+      width: 52px; height: 52px;
+      border-radius: 10px;
+      background: var(--laranja);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .destaque-icon svg { width: 26px; height: 26px; fill: var(--branco); }
+    .destaque-box h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      color: var(--branco);
+      margin-bottom: 4px;
+    }
+    .destaque-box p {
+      font-size: .82rem;
+      color: rgba(255,255,255,.5);
+      line-height: 1.5;
+    }
+
+    /* Timeline */
+    .timeline { display: flex; flex-direction: column; gap: 0; }
+    .tl-item {
+      display: flex;
+      gap: 20px;
+      position: relative;
+    }
+    .tl-left {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex-shrink: 0;
+      width: 50px;
+    }
+    .tl-dot {
+      width: 50px; height: 50px;
+      border-radius: 50%;
+      background: var(--laranja);
+      color: var(--branco);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .05em;
+      box-shadow: 0 4px 18px rgba(232,115,26,.3);
+      flex-shrink: 0;
+    }
+    .tl-line {
+      width: 2px;
+      flex: 1;
+      background: var(--cinza-claro);
+      min-height: 28px;
+      margin: 4px 0;
+    }
+    .tl-body {
+      padding-bottom: 32px;
+    }
+    .tl-item:last-child .tl-body { padding-bottom: 0; }
+    .tl-body h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+      color: var(--preto);
+      margin-bottom: 6px;
+    }
+    .tl-body p {
+      font-size: .88rem;
+      color: var(--texto-leve);
+      line-height: 1.65;
+    }
+
+    /* =============================
+       LINHAS DE PRODUTOS
+    ============================= */
+    #linhas {
+      padding: 104px 0;
+      background: linear-gradient(rgba(30,30,30,0.88), rgba(30,30,30,0.88)), url('./bg-linhas.jpg') center/cover no-repeat;
+      position: relative;
+      overflow: hidden;
+    }
+    #linhas::before {
+      content: '';
+      position: absolute;
+      top: -200px; left: 50%;
+      transform: translateX(-50%);
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, rgba(232,115,26,.07) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .sec-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .sec-header h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.9rem, 4vw, 2.9rem);
+      font-weight: 700;
+      color: var(--branco);
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+    .sec-header p {
+      font-size: 1rem;
+      color: rgba(255,255,255,.48);
+      max-width: 520px;
+      margin: 0 auto;
+      line-height: 1.75;
+    }
+
+    /* Adapta cor para seções claras */
+    .sec-header.dark h2 { color: var(--preto); }
+    .sec-header.dark p { color: var(--texto-leve); }
+
+    .linhas-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .linha-card {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.07);
+      border-radius: 12px;
+      padding: 32px 24px;
+      position: relative;
+      overflow: hidden;
+      transition: transform var(--t) var(--ease), background var(--t), border-color var(--t);
+    }
+    .linha-card::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--laranja);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--t) var(--ease);
+    }
+    .linha-card:hover {
+      transform: translateY(-8px);
+      background: rgba(255,255,255,.07);
+      border-color: rgba(232,115,26,.25);
+    }
+    .linha-card:hover::after { transform: scaleX(1); }
+
+    .linha-icone {
+      width: 52px; height: 52px;
+      border-radius: 10px;
+      background: rgba(232,115,26,.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+    }
+    .linha-icone svg { width: 26px; height: 26px; fill: var(--laranja); }
+
+    .linha-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      color: var(--branco);
+      margin-bottom: 10px;
+    }
+    .linha-card > p {
+      font-size: .87rem;
+      color: rgba(255,255,255,.45);
+      line-height: 1.7;
+      margin-bottom: 22px;
+    }
+
+    .linha-specs { display: flex; flex-direction: column; gap: 7px; }
+    .spec-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: .78rem;
+      color: rgba(255,255,255,.38);
+    }
+    .spec-row::before {
+      content: '';
+      width: 5px; height: 5px;
+      border-radius: 50%;
+      background: var(--laranja);
+      flex-shrink: 0;
+    }
+
+    .linha-tag {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 5px 14px;
+      background: rgba(232,115,26,.13);
+      border-radius: 100px;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      color: var(--laranja-claro);
+      text-transform: uppercase;
+    }
+
+    /* =============================
+       SERVIÇOS
+    ============================= */
+    #servicos {
+      padding: 104px 0;
+      background: linear-gradient(rgba(247,242,236,0.90), rgba(247,242,236,0.90)), url('./bg-servicos.jpg') center/cover no-repeat;
+    }
+    .servicos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 60px;
+    }
+    .serv-card {
+      background: var(--branco);
+      border-radius: 14px;
+      padding: 44px 32px;
+      text-align: center;
+      box-shadow: 0 3px 20px rgba(0,0,0,.05);
+      transition: transform var(--t) var(--ease), box-shadow var(--t);
+    }
+    .serv-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 40px rgba(232,115,26,.1);
+    }
+    .serv-icone {
+      width: 70px; height: 70px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--laranja), var(--laranja-claro));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 26px;
+      box-shadow: 0 8px 26px rgba(232,115,26,.28);
+    }
+    .serv-icone svg { width: 32px; height: 32px; fill: var(--branco); }
+    .serv-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      color: var(--preto);
+      margin-bottom: 14px;
+    }
+    .serv-card p {
+      font-size: .93rem;
+      color: var(--texto-leve);
+      line-height: 1.75;
+    }
+
+    /* =============================
+       VÍDEOS
+    ============================= */
+    #videos {
+      padding: 104px 0;
+      background: linear-gradient(135deg, var(--branco-quente) 0%, var(--fundo-sec) 100%);
+      position: relative;
+    }
+    #videos::before {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      width: 400px; height: 400px;
+      background: radial-gradient(ellipse 100% 100% at 100% 0%, rgba(232,115,26,.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .videos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 32px;
+      margin-top: 60px;
+      position: relative;
+      z-index: 1;
+      align-items: start;
+    }
+    .videos-grid .video-card:nth-child(2) { order: 5; }
+    .videos-grid .video-card:nth-child(6) { order: 6; }
+
+    .video-card {
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 32px rgba(0,0,0,.08);
+      transition: transform var(--t) var(--ease), box-shadow var(--t) var(--ease);
+      background: var(--preto);
+    }
+    .video-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 16px 48px rgba(232,115,26,.15);
+    }
+    .video-card video {
+      width: 100%;
+      height: auto;
+      display: block;
+      max-width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: contain;
+    }
+
+    /* =============================
+       CONTATO
+    ============================= */
+    #contato {
+      padding: 104px 0;
+      background: linear-gradient(rgba(255,255,255,0.93), rgba(255,255,255,0.93)), url('./bg-contato.jpg') center/cover no-repeat;
+    }
+    .contato-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.45fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .contato-info { display: flex; flex-direction: column; gap: 22px; }
+    .ci-item { display: flex; gap: 14px; align-items: flex-start; }
+    .ci-icone {
+      width: 46px; height: 46px;
+      border-radius: 10px;
+      background: rgba(232,115,26,.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .ci-icone svg { width: 20px; height: 20px; fill: var(--laranja); }
+    .ci-txt label {
+      display: block;
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--cinza);
+      margin-bottom: 3px;
+    }
+    .ci-txt p, .ci-txt a {
+      font-size: .93rem;
+      color: var(--texto);
+      line-height: 1.6;
+    }
+    .ci-txt a { color: var(--laranja); }
+    .ci-txt a:hover { opacity: .7; }
+
+    .social-list { display: flex; flex-direction: column; gap: 6px; }
+    .social-list a {
+      font-size: .9rem;
+      color: var(--laranja);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: opacity var(--t);
+    }
+    .social-list a:hover { opacity: .7; }
+    .social-list a::before { content: '@'; opacity: .5; font-size: .8rem; }
+
+    /* Horários */
+    .horarios {
+      padding: 20px 24px;
+      background: var(--branco-quente);
+      border-radius: 10px;
+      border-left: 4px solid var(--laranja);
+    }
+    .horarios h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--preto);
+      margin-bottom: 10px;
+    }
+    .h-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: .88rem;
+      padding: 5px 0;
+      border-bottom: 1px solid var(--cinza-claro);
+    }
+    .h-row:last-child { border-bottom: none; }
+    .h-row span:first-child { color: var(--texto-leve); }
+    .h-row span:last-child { font-weight: 600; color: var(--texto); }
+
+    /* Coluna direita contato */
+    .contato-direita {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* Mapa */
+    .mapa-box {
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 36px rgba(0,0,0,.1);
+    }
+    .mapa-box iframe {
+      width: 100%; height: 430px;
+      border: none;
+      display: block;
+    }
+
+    /* =============================
+       FOOTER
+    ============================= */
+    footer {
+      background: var(--preto);
+      padding: 64px 0 36px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+
+    .footer-brand { display: flex; flex-direction: column; gap: 14px; }
+    .fb-logo { display: flex; align-items: center; gap: 12px; }
+    .fb-logo img {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .fb-logo span {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--branco);
+    }
+    .footer-brand p {
+      font-size: .87rem;
+      color: rgba(255,255,255,.38);
+      line-height: 1.7;
+      max-width: 290px;
+    }
+    .footer-cnpj {
+      font-size: .72rem;
+      color: rgba(255,255,255,.2);
+    }
+
+    .footer-col h4 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--laranja);
+      margin-bottom: 18px;
+    }
+    .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a {
+      font-size: .88rem;
+      color: rgba(255,255,255,.4);
+      transition: color var(--t);
+    }
+    .footer-col ul li a:hover { color: var(--laranja); }
+
+    .footer-sep {
+      height: 1px;
+      background: rgba(255,255,255,.07);
+      margin-bottom: 28px;
+    }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: .78rem;
+      color: rgba(255,255,255,.25);
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* =============================
+       WHATSAPP FLUTUANTE
+    ============================= */
+    .wa-float {
+      position: fixed;
+      bottom: 26px; right: 26px;
+      z-index: 900;
+      width: 54px; height: 54px;
+      border-radius: 50%;
+      background: #25D366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 18px rgba(37,211,102,.38);
+      transition: transform var(--t), box-shadow var(--t);
+    }
+    .wa-float:hover {
+      transform: scale(1.07);
+      box-shadow: 0 6px 26px rgba(37,211,102,.5);
+    }
+    .wa-float svg { width: 28px; height: 28px; fill: var(--branco); }
+
+    /* =============================
+       ANIMAÇÕES KEYFRAMES
+    ============================= */
+    @keyframes deslizaDown {
+      from { opacity: 0; transform: translateY(-18px); }
+      to   { opacity: 1; transform: none; }
+    }
+    @keyframes deslizaUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: none; }
+    }
+    @keyframes deslizaRight {
+      from { opacity: 0; transform: translateX(36px); }
+      to   { opacity: 1; transform: none; }
+    }
+
+    /* =============================
+       RESPONSIVO
+    ============================= */
+    @media (max-width: 1100px) {
+      .linhas-grid { grid-template-columns: repeat(2, 1fr); }
+      .hero-logoring { display: none; }
+      .hero-inner { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 900px) {
+      .nav-desktop { display: none; }
+      .burger { display: flex; }
+      .nav-mobile { display: flex; }
+
+      .sobre-grid { grid-template-columns: 1fr; gap: 52px; }
+      .servicos-grid { grid-template-columns: 1fr; }
+      .contato-grid { grid-template-columns: 1fr; }
+      .videos-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr; gap: 36px; }
+      .hero-stats-row { flex-wrap: wrap; }
+      .stat-item { min-width: 50%; border-bottom: 1px solid rgba(255,255,255,.07); }
+    }
+
+    @media (max-width: 640px) {
+      .linhas-grid { grid-template-columns: 1fr; }
+      .hero-btns { flex-direction: column; }
+      .hero-inner { padding: 48px 0 120px; }
+      .videos-grid { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header id="header" role="banner">
+    <div class="container">
+      <div class="header-inner">
+        <a href="#hero" class="logo-wrap" aria-label="Carlos Projetista — página inicial">
+          <img src="./1775902670366_4d4d85db_cf2e_4e8c_8f14_4079076420ae.jpeg" alt="Logomarca Carlos Projetista">
+        </a>
+
+        <nav class="nav-desktop" aria-label="Menu principal">
+          <a href="#hero" class="nav-home">Início</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#linhas">Linhas</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#videos">Galeria</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMobile">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile nav -->
+  <nav class="nav-mobile" id="navMobile" aria-label="Menu mobile">
+    <a href="#hero" class="nav-home" onclick="fecharMenu()">Início</a>
+    <a href="#sobre"    onclick="fecharMenu()">Sobre</a>
+    <a href="#linhas"   onclick="fecharMenu()">Linhas de produtos</a>
+    <a href="#servicos" onclick="fecharMenu()">Serviços</a>
+    <a href="#videos" onclick="fecharMenu()">Galeria</a>
+    <a href="#contato"  onclick="fecharMenu()">Contato</a>
+  </nav>
+
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero" aria-labelledby="hero-h1">
+    <div class="hero-diagonal" aria-hidden="true">
+      <svg viewBox="0 0 600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="100,0 600,0 600,900 0,900" fill="white"/>
+        <line x1="200" y1="0" x2="600" y2="800" stroke="#E8731A" stroke-width="1.5"/>
+        <line x1="350" y1="0" x2="600" y2="500" stroke="#E8731A" stroke-width="1"/>
+        <line x1="500" y1="0" x2="600" y2="200" stroke="#E8731A" stroke-width=".8"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="hero-pill">
+            <span class="pip"></span>
+            3x empresa mais lembrada — Nova Granada/SP
+          </div>
+
+          <h1 id="hero-h1">Carlos Projetista</h1>
+
+          <h2>Referência em estofados de alta qualidade no interior paulista. Da linha popular à linha elétrica motorizada, com fabricação própria e entrega em até 200 km.</h2>
+
+          <p class="hero-slogan">"Estofados feitos para durar"</p>
+
+          <div class="hero-btns">
+            <!-- Substitua XXXXXXXXX pelo número real: ex: 5517999999999 -->
+            <a href="https://wa.me/5517XXXXXXXXX" class="btn-pri" target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento pelo WhatsApp">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.12 1.522 5.853L.057 23.57c-.077.293.196.556.485.469l5.802-1.518A11.935 11.935 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-1.964 0-3.797-.572-5.337-1.554l-3.732.978.999-3.63A9.767 9.767 0 012.182 12C2.182 6.56 6.56 2.182 12 2.182c5.44 0 9.818 4.378 9.818 9.818 0 5.44-4.378 9.818-9.818 9.818z"/></svg>
+              Solicitar orçamento
+            </a>
+            <a href="#sobre" class="btn-sec">
+              Conheça nossa história
+            </a>
+            <a href="#videos" class="btn-sec">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              Ver galeria de vídeos
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="hero-stats" aria-label="Nossos números">
+      <div class="container">
+        <div class="hero-stats-row">
+          <div class="stat-item">
+            <span class="stat-num" data-count="12" data-suffix="+">0</span>
+            <span class="stat-lbl">Anos de experiência</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="200" data-suffix="km">0</span>
+            <span class="stat-lbl">Raio de entrega</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="4" data-suffix="">0</span>
+            <span class="stat-lbl">Linhas de produtos</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="3" data-suffix="x">0</span>
+            <span class="stat-lbl">Prêmios consecutivos</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== SOBRE ===================== -->
+  <section id="sobre" aria-labelledby="sobre-h2">
+    <div class="container">
+      <div class="sobre-grid">
+
+        <div class="sobre-esq rev">
+          <span class="label-sec">Nossa história</span>
+          <h2 id="sobre-h2">Tradição e qualidade que começaram numa garagem</h2>
+          <p>A <strong>Carlos Projetista</strong> é uma das empresas de móveis estofados mais tradicionais na região de Nova Granada/SP. Sua sede inicial surgiu no bairro Parque das Américas, quando ainda era uma garagem — trabalhando com reformas e fabricação personalizada.</p>
+          <p>Desde <strong>2013</strong>, a empresa cria, produz, vende e entrega em um raio de <strong>200 km</strong>. Atua com móveis da linha popular até os de mais alto padrão: tradicionais, articulados, reclináveis, elétricos e motorizados.</p>
+          <p>Uma trajetória reconhecida pela comunidade: <strong>3 anos consecutivos eleita a empresa mais lembrada</strong> na opinião pública da região.</p>
+
+          <div class="destaque-box">
+            <div class="destaque-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div>
+              <h3>3x empresa mais lembrada</h3>
+              <p>Três anos consecutivos reconhecida pela opinião pública como referência em estofados em Nova Granada/SP</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="sobre-dir rev" style="transition-delay:.15s">
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-left">
+                <div class="tl-dot">2013</div>
+                <div class="tl-line"></div>
+              </div>
+              <div class="tl-body">
+                <h3>A origem</h3>
+                <p>Início das atividades em uma garagem no Parque das Américas, com reformas e fabricação sob encomenda.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-left">
+                <div class="tl-dot" style="font-size:.7rem;letter-spacing:0">Fab.</div>
+                <div class="tl-line"></div>
+              </div>
+              <div class="tl-body">
+                <h3>Fabricação própria</h3>
+                <p>Expansão com estrutura industrial, desenvolvendo 4 linhas — da popular à super forte, com capacidade de 360 kg.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-left">
+                <div class="tl-dot" style="font-size:.7rem;letter-spacing:0">Elét.</div>
+                <div class="tl-line"></div>
+              </div>
+              <div class="tl-body">
+                <h3>Linha elétrica motorizada</h3>
+                <p>Lançamento dos sofás elétricos com 60% de estrutura em ferro e articulação motorizada de alta durabilidade.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-left">
+                <div class="tl-dot" style="font-size:.7rem;letter-spacing:0">Hoje</div>
+              </div>
+              <div class="tl-body">
+                <h3>Referência regional</h3>
+                <p>Premiada 3x consecutivas, com entrega em todo o interior paulista e estados vizinhos no raio de 200 km.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== LINHAS DE PRODUTOS ===================== -->
+  <section id="linhas" aria-labelledby="linhas-h2">
+    <div class="container">
+      <div class="sec-header rev">
+        <span class="label-sec">Nossas linhas</span>
+        <h2 id="linhas-h2">Qualidade para cada necessidade</h2>
+        <p>Quatro linhas desenvolvidas para atender desde o uso cotidiano até as mais altas exigências de resistência e conforto.</p>
+      </div>
+
+      <div class="linhas-grid">
+
+        <div class="linha-card rev">
+          <div class="linha-icone">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 9V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v3a2 2 0 0 0-2 2v5h1.33L4 18h1l1.67-2H17.33L19 18h1l1.67-2H23v-5a2 2 0 0 0-2-2zm-4 0H7V6h10v3z"/></svg>
+          </div>
+          <h3>Linha popular</h3>
+          <p>Conforto acessível para o dia a dia. Estrutura sólida e design contemporâneo para quem busca qualidade com custo-benefício.</p>
+          <div class="linha-specs">
+            <div class="spec-row">Uso residencial cotidiano</div>
+            <div class="spec-row">Estrutura reforçada</div>
+            <div class="spec-row">Variedade de tecidos e cores</div>
+          </div>
+          <span class="linha-tag">Econômico</span>
+        </div>
+
+        <div class="linha-card rev" style="transition-delay:.1s">
+          <div class="linha-icone">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 9V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v3a2 2 0 0 0-2 2v5h1.33L4 18h1l1.67-2H17.33L19 18h1l1.67-2H23v-5a2 2 0 0 0-2-2zm-4 0H7V6h10v3z"/></svg>
+          </div>
+          <h3>Linha tradicional</h3>
+          <p>Alta resistência com acabamento refinado. A escolha mais versátil para quem exige durabilidade e elegância.</p>
+          <div class="linha-specs">
+            <div class="spec-row">Capacidade: até 280 kg</div>
+            <div class="spec-row">Estrutura super reforçada</div>
+            <div class="spec-row">Ampla customização</div>
+          </div>
+          <span class="linha-tag">Mais vendida</span>
+        </div>
+
+        <div class="linha-card rev" style="transition-delay:.2s">
+          <div class="linha-icone">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 4l6 2.67V11c0 3.88-2.66 7.5-6 8.93C8.66 18.5 6 14.88 6 11V7.67L12 5z"/></svg>
+          </div>
+          <h3>Linha super forte</h3>
+          <p>Máxima resistência para uso intensivo. Desenvolvida para suportar grandes cargas sem comprometer o conforto.</p>
+          <div class="linha-specs">
+            <div class="spec-row">Capacidade: até 360 kg</div>
+            <div class="spec-row">Estrutura extra reforçada</div>
+            <div class="spec-row">Alta durabilidade comprovada</div>
+          </div>
+          <span class="linha-tag">Alta resistência</span>
+        </div>
+
+        <div class="linha-card rev" style="transition-delay:.3s">
+          <div class="linha-icone">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1V2h-2v2H9V2H7zm-1 6h12v12H6V8zm5 2v2H9v-2h2zm4 0v2h-2v-2h2zm-4 4v2H9v-2h2zm4 0v2h-2v-2h2z"/></svg>
+          </div>
+          <h3>Linha elétrica</h3>
+          <p>Tecnologia e sofisticação. Reclino motorizado com acionamento elétrico e estrutura majoritariamente em ferro.</p>
+          <div class="linha-specs">
+            <div class="spec-row">60% estrutura em ferro</div>
+            <div class="spec-row">Articulação motorizada: 130 kg</div>
+            <div class="spec-row">Demais itens: até 360 kg</div>
+          </div>
+          <span class="linha-tag">Premium</span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ===================== SERVIÇOS ===================== -->
+  <section id="servicos" aria-labelledby="servicos-h2">
+    <div class="container">
+      <div class="sec-header dark rev">
+        <span class="label-sec">O que fazemos</span>
+        <h2 id="servicos-h2">Serviços completos em estofados</h2>
+        <p>Além da venda de móveis novos, oferecemos soluções personalizadas para renovar e adaptar seu espaço.</p>
+      </div>
+
+      <div class="servicos-grid">
+
+        <div class="serv-card rev">
+          <div class="serv-icone">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg>
+          </div>
+          <h3>Reformas</h3>
+          <p>Revitalize seus estofados com nova espuma, tecido e acabamento. Seu sofá favorito com aparência e conforto renovados, como se fosse novo.</p>
+        </div>
+
+        <div class="serv-card rev" style="transition-delay:.1s">
+          <div class="serv-icone">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+          </div>
+          <h3>Sob medida</h3>
+          <p>Criamos o estofado exato para o seu espaço. Dimensões, formatos e configurações desenvolvidos exclusivamente para a sua necessidade.</p>
+        </div>
+
+        <div class="serv-card rev" style="transition-delay:.2s">
+          <div class="serv-icone">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 1 0-20 10 10 0 0 1 0 20zm-1-7h2v2h-2v-2zm0-10h2v8h-2V5z"/></svg>
+          </div>
+          <h3>Personalização</h3>
+          <p>Escolha tecido, cor, modelo e acabamento. Do estilo contemporâneo ao clássico — cada detalhe feito conforme o seu gosto.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== VÍDEOS ===================== -->
+  <section id="videos" aria-labelledby="videos-h2">
+    <div class="container">
+      <div class="rev">
+        <span class="label-sec">Conheça nossos produtos</span>
+        <h2 id="videos-h2" style="font-family:'Playfair Display',serif;font-size:clamp(2rem,4.5vw,2.8rem);font-weight:700;line-height:1.15;color:var(--texto);margin-bottom:14px;">
+          Galeria de vídeos
+        </h2>
+        <p style="font-size:1rem;color:var(--texto-leve);margin-bottom:48px;max-width:600px;line-height:1.8;">
+          Veja na prática os detalhes de qualidade, design e acabamento dos nossos estofados. Explore cada coleção em movimento.
+        </p>
+      </div>
+
+      <div class="videos-grid">
+        <div class="video-card">
+          <video controls>
+            <source src="./videos/1454778953111173.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5
+          </video>
+        </div>
+        <div class="video-card">
+          <video controls>
+            <source src="./videos/1560702081694137.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5
+          </video>
+        </div>
+        <div class="video-card">
+          <video controls>
+            <source src="./videos/2035528977036603.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5
+          </video>
+        </div>
+        <div class="video-card">
+          <video controls>
+            <source src="./videos/2127276921169993.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5
+          </video>
+        </div>
+        <div class="video-card">
+          <video controls>
+            <source src="./videos/940982788571640.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5
+          </video>
+        </div>
+        <div class="video-card">
+          <video controls>
+            <source src="./videos/943784825226618.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== CONTATO ===================== -->
+  <section id="contato" aria-labelledby="contato-h2">
+    <div class="container">
+      <div class="contato-grid">
+
+        <div>
+          <div class="rev">
+            <span class="label-sec">Fale conosco</span>
+            <h2 id="contato-h2" style="font-family:'Playfair Display',serif;font-size:clamp(1.9rem,4vw,2.7rem);font-weight:700;line-height:1.18;color:var(--preto);margin-bottom:14px;">
+              Visite-nos ou entre em contato
+            </h2>
+            <p style="font-size:1rem;color:var(--texto-leve);line-height:1.75;margin-bottom:36px;">
+              Estamos em Nova Granada/SP, prontos para atendê-lo pessoalmente ou pelo WhatsApp.
+            </p>
+          </div>
+
+          <div class="contato-info rev" style="transition-delay:.1s">
+            <div class="ci-item">
+              <div class="ci-icone">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+              </div>
+              <div class="ci-txt">
+                <label>Endereço</label>
+                <p>Rua Amid Charaf Bdine, 698 — Centro<br>Nova Granada/SP — CEP 15440-017</p>
+              </div>
+            </div>
+
+            <div class="ci-item">
+              <div class="ci-icone">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </div>
+              <div class="ci-txt">
+                <label>E-mail</label>
+                <p><a href="mailto:carlos_projetistang@icloud.com">carlos_projetistang@icloud.com</a></p>
+              </div>
+            </div>
+
+            <div class="ci-item">
+              <div class="ci-icone">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10A5 5 0 0 1 12 7zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+              </div>
+              <div class="ci-txt">
+                <label>Instagram</label>
+                <div class="social-list">
+                  <a href="https://www.instagram.com/carlosprojetistadecor" target="_blank" rel="noopener noreferrer">carlosprojetistadecor</a>
+                  <a href="https://www.instagram.com/carlosprojetista2018"  target="_blank" rel="noopener noreferrer">carlosprojetista2018</a>
+                  <a href="https://www.instagram.com/carlospremierng"       target="_blank" rel="noopener noreferrer">carlospremierng</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="contato-direita">
+          <div class="mapa-box rev" style="transition-delay:.25s">
+            <iframe
+              src="https://maps.google.com/maps?q=-20.529465,-49.317333&z=16&output=embed"
+              title="Localização Carlos Projetista — Rua Amid Charaf Bdine 698, Nova Granada/SP"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+          <div class="horarios rev" style="transition-delay:.3s">
+            <h3>Horário de funcionamento</h3>
+            <div class="h-row"><span>Segunda a sexta</span><span>08:00 – 18:00</span></div>
+            <div class="h-row"><span>Intervalo de almoço</span><span>11:30 – 12:45</span></div>
+            <div class="h-row"><span>Sábado</span><span>08:00 – 12:00</span></div>
+            <div class="h-row"><span>Domingo</span><span>Fechado</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="fb-logo">
+            <img src="./1775902670366_4d4d85db_cf2e_4e8c_8f14_4079076420ae.jpeg" alt="Logo Carlos Projetista">
+          </div>
+          <p>Indústria e comércio de estofados em Nova Granada/SP. Tradição, qualidade e durabilidade desde 2013.</p>
+          <p class="footer-cnpj">CNPJ: 27.629.754/0001-61</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Links de navegação">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#linhas">Linhas de produtos</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#servicos">Reformas</a></li>
+            <li><a href="#servicos">Sob medida</a></li>
+            <li><a href="#servicos">Personalização</a></li>
+            <!-- Substitua XXXXXXXXX pelo número real: ex: 5517999999999 -->
+            <li><a href="https://wa.me/5517XXXXXXXXX" target="_blank" rel="noopener noreferrer">Solicitar orçamento</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-sep"></div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Carlos Projetista. Todos os direitos reservados.</span>
+        <span>Nova Granada/SP</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ===================== WHATSAPP FLUTUANTE ===================== -->
+  <!-- Substitua XXXXXXXXX pelo número real: ex: 5517999999999 -->
+  <a
+    href="https://wa.me/5517XXXXXXXXX"
+    class="wa-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Fale conosco pelo WhatsApp"
+    title="Fale conosco pelo WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.12 1.522 5.853L.057 23.57c-.077.293.196.556.485.469l5.802-1.518A11.935 11.935 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-1.964 0-3.797-.572-5.337-1.554l-3.732.978.999-3.63A9.767 9.767 0 012.182 12C2.182 6.56 6.56 2.182 12 2.182c5.44 0 9.818 4.378 9.818 9.818 0 5.44-4.378 9.818-9.818 9.818z"/></svg>
+  </a>
+
+
+  <!-- ===================== RODAPÉ MONTESITE ===================== -->
+  <!-- Rodapé MonteSite - Atualização Automática -->
+  <div id="montesite-footer-badge"></div>
+  <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script>
+    // ---- Header scroll
+    const header = document.getElementById('header');
+    const onScroll = () => header.classList.toggle('solid', window.scrollY > 50);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // ---- Menu mobile
+    const burger  = document.getElementById('burger');
+    const navMob  = document.getElementById('navMobile');
+
+    burger.addEventListener('click', () => {
+      const aberto = navMob.classList.toggle('open');
+      burger.classList.toggle('open', aberto);
+      burger.setAttribute('aria-expanded', String(aberto));
+    });
+
+    function fecharMenu() {
+      navMob.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    }
+
+    // Fechar ao clicar fora
+    document.addEventListener('click', e => {
+      if (!header.contains(e.target) && !navMob.contains(e.target)) fecharMenu();
+    });
+
+    // ---- Scroll reveal
+    const revEls = document.querySelectorAll('.rev');
+    const revObs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('on');
+          revObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revEls.forEach(el => revObs.observe(el));
+
+    // ---- Contador animado
+    const countEls = document.querySelectorAll('[data-count]');
+    const countObs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const el     = e.target;
+        const target = parseInt(el.dataset.count, 10);
+        const suffix = el.dataset.suffix || '';
+        let cur = 0;
+        const step = Math.ceil(target / 35);
+        const tick = setInterval(() => {
+          cur = Math.min(cur + step, target);
+          el.textContent = cur + suffix;
+          if (cur >= target) clearInterval(tick);
+        }, 40);
+        countObs.unobserve(el);
+      });
+    }, { threshold: 0.6 });
+    countEls.forEach(el => countObs.observe(el));
+
+
+  </script>
+
+</body>
+</html>

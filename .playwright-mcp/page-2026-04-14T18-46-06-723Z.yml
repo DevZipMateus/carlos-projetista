@@ -1,0 +1,273 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "Carlos Projetista — página inicial" [ref=e5] [cursor=pointer]:
+        - /url: "#hero"
+        - img "Logomarca Carlos Projetista" [ref=e6]
+        - generic [ref=e7]:
+          - strong [ref=e8]: Carlos Projetista
+          - generic [ref=e9]: Estofados
+      - navigation "Menu principal" [ref=e10]:
+        - link "Sobre" [ref=e11] [cursor=pointer]:
+          - /url: "#sobre"
+        - link "Linhas" [ref=e12] [cursor=pointer]:
+          - /url: "#linhas"
+        - link "Serviços" [ref=e13] [cursor=pointer]:
+          - /url: "#servicos"
+        - link "Contato" [ref=e14] [cursor=pointer]:
+          - /url: "#contato"
+        - link "Vitrine" [ref=e15] [cursor=pointer]:
+          - /url: ./vitrine.html
+        - link "Solicitar orçamento" [ref=e16] [cursor=pointer]:
+          - /url: https://wa.me/5517XXXXXXXXX
+  - navigation "Menu mobile" [ref=e17]:
+    - link "Sobre" [ref=e18] [cursor=pointer]:
+      - /url: "#sobre"
+    - link "Linhas de produtos" [ref=e19] [cursor=pointer]:
+      - /url: "#linhas"
+    - link "Serviços" [ref=e20] [cursor=pointer]:
+      - /url: "#servicos"
+    - link "Contato" [ref=e21] [cursor=pointer]:
+      - /url: "#contato"
+    - link "Vitrine" [ref=e22] [cursor=pointer]:
+      - /url: ./vitrine.html
+    - link "Orçamento pelo WhatsApp" [ref=e23] [cursor=pointer]:
+      - /url: https://wa.me/5517XXXXXXXXX
+  - region "Carlos Projetista" [ref=e24]:
+    - generic:
+      - img
+    - generic [ref=e27]:
+      - generic [ref=e28]: 3x empresa mais lembrada — Nova Granada/SP
+      - heading "Carlos Projetista" [level=1] [ref=e30]:
+        - text: Carlos
+        - emphasis [ref=e31]: Projetista
+      - heading "Referência em estofados de alta qualidade no interior paulista. Da linha popular à linha elétrica motorizada, com fabricação própria e entrega em até 200 km." [level=2] [ref=e32]
+      - paragraph [ref=e33]: "\"Estofados feitos para durar\""
+      - generic [ref=e34]:
+        - link "Solicitar orçamento pelo WhatsApp" [ref=e35] [cursor=pointer]:
+          - /url: https://wa.me/5517XXXXXXXXX
+          - img [ref=e36]
+          - text: Solicitar orçamento
+        - link "Conheça nossa história" [ref=e39] [cursor=pointer]:
+          - /url: "#sobre"
+    - generic "Nossos números" [ref=e40]:
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e44]: "0"
+          - generic [ref=e45]: Anos de experiência
+        - generic [ref=e46]:
+          - generic [ref=e47]: "0"
+          - generic [ref=e48]: Raio de entrega
+        - generic [ref=e49]:
+          - generic [ref=e50]: "0"
+          - generic [ref=e51]: Linhas de produtos
+        - generic [ref=e52]:
+          - generic [ref=e53]: "0"
+          - generic [ref=e54]: Prêmios consecutivos
+  - region "Tradição e qualidade que começaram numa garagem" [ref=e55]:
+    - generic [ref=e57]:
+      - generic [ref=e58]:
+        - generic [ref=e59]: Nossa história
+        - heading "Tradição e qualidade que começaram numa garagem" [level=2] [ref=e60]
+        - paragraph [ref=e61]:
+          - text: A
+          - strong [ref=e62]: Carlos Projetista
+          - text: é uma das empresas de móveis estofados mais tradicionais na região de Nova Granada/SP. Sua sede inicial surgiu no bairro Parque das Américas, quando ainda era uma garagem — trabalhando com reformas e fabricação personalizada.
+        - paragraph [ref=e63]:
+          - text: Desde
+          - strong [ref=e64]: "2013"
+          - text: ", a empresa cria, produz, vende e entrega em um raio de"
+          - strong [ref=e65]: 200 km
+          - text: ". Atua com móveis da linha popular até os de mais alto padrão: tradicionais, articulados, reclináveis, elétricos e motorizados."
+        - paragraph [ref=e66]:
+          - text: "Uma trajetória reconhecida pela comunidade:"
+          - strong [ref=e67]: 3 anos consecutivos eleita a empresa mais lembrada
+          - text: na opinião pública da região.
+        - generic [ref=e68]:
+          - img [ref=e70]
+          - generic [ref=e72]:
+            - heading "3x empresa mais lembrada" [level=3] [ref=e73]
+            - paragraph [ref=e74]: Três anos consecutivos reconhecida pela opinião pública como referência em estofados em Nova Granada/SP
+      - generic [ref=e76]:
+        - generic [ref=e77]:
+          - generic [ref=e79]: "2013"
+          - generic [ref=e81]:
+            - heading "A origem" [level=3] [ref=e82]
+            - paragraph [ref=e83]: Início das atividades em uma garagem no Parque das Américas, com reformas e fabricação sob encomenda.
+        - generic [ref=e84]:
+          - generic [ref=e86]: Fab.
+          - generic [ref=e88]:
+            - heading "Fabricação própria" [level=3] [ref=e89]
+            - paragraph [ref=e90]: Expansão com estrutura industrial, desenvolvendo 4 linhas — da popular à super forte, com capacidade de 360 kg.
+        - generic [ref=e91]:
+          - generic [ref=e93]: Elét.
+          - generic [ref=e95]:
+            - heading "Linha elétrica motorizada" [level=3] [ref=e96]
+            - paragraph [ref=e97]: Lançamento dos sofás elétricos com 60% de estrutura em ferro e articulação motorizada de alta durabilidade.
+        - generic [ref=e98]:
+          - generic [ref=e100]: Hoje
+          - generic [ref=e101]:
+            - heading "Referência regional" [level=3] [ref=e102]
+            - paragraph [ref=e103]: Premiada 3x consecutivas, com entrega em todo o interior paulista e estados vizinhos no raio de 200 km.
+  - region "Qualidade para cada necessidade" [ref=e104]:
+    - generic [ref=e105]:
+      - generic [ref=e106]:
+        - generic [ref=e107]: Nossas linhas
+        - heading "Qualidade para cada necessidade" [level=2] [ref=e108]
+        - paragraph [ref=e109]: Quatro linhas desenvolvidas para atender desde o uso cotidiano até as mais altas exigências de resistência e conforto.
+      - generic [ref=e110]:
+        - generic [ref=e111]:
+          - img [ref=e113]
+          - heading "Linha popular" [level=3] [ref=e115]
+          - paragraph [ref=e116]: Conforto acessível para o dia a dia. Estrutura sólida e design contemporâneo para quem busca qualidade com custo-benefício.
+          - generic [ref=e117]:
+            - generic [ref=e118]: Uso residencial cotidiano
+            - generic [ref=e119]: Estrutura reforçada
+            - generic [ref=e120]: Variedade de tecidos e cores
+          - generic [ref=e121]: Econômico
+        - generic [ref=e122]:
+          - img [ref=e124]
+          - heading "Linha tradicional" [level=3] [ref=e126]
+          - paragraph [ref=e127]: Alta resistência com acabamento refinado. A escolha mais versátil para quem exige durabilidade e elegância.
+          - generic [ref=e128]:
+            - generic [ref=e129]: "Capacidade: até 280 kg"
+            - generic [ref=e130]: Estrutura super reforçada
+            - generic [ref=e131]: Ampla customização
+          - generic [ref=e132]: Mais vendida
+        - generic [ref=e133]:
+          - img [ref=e135]
+          - heading "Linha super forte" [level=3] [ref=e137]
+          - paragraph [ref=e138]: Máxima resistência para uso intensivo. Desenvolvida para suportar grandes cargas sem comprometer o conforto.
+          - generic [ref=e139]:
+            - generic [ref=e140]: "Capacidade: até 360 kg"
+            - generic [ref=e141]: Estrutura extra reforçada
+            - generic [ref=e142]: Alta durabilidade comprovada
+          - generic [ref=e143]: Alta resistência
+        - generic [ref=e144]:
+          - img [ref=e146]
+          - heading "Linha elétrica" [level=3] [ref=e148]
+          - paragraph [ref=e149]: Tecnologia e sofisticação. Reclino motorizado com acionamento elétrico e estrutura majoritariamente em ferro.
+          - generic [ref=e150]:
+            - generic [ref=e151]: 60% estrutura em ferro
+            - generic [ref=e152]: "Articulação motorizada: 130 kg"
+            - generic [ref=e153]: "Demais itens: até 360 kg"
+          - generic [ref=e154]: Premium
+      - link "Explorar na Vitrine" [ref=e156] [cursor=pointer]:
+        - /url: ./vitrine.html
+  - region "Serviços completos em estofados" [ref=e157]:
+    - generic [ref=e158]:
+      - generic [ref=e159]:
+        - generic [ref=e160]: O que fazemos
+        - heading "Serviços completos em estofados" [level=2] [ref=e161]
+        - paragraph [ref=e162]: Além da venda de móveis novos, oferecemos soluções personalizadas para renovar e adaptar seu espaço.
+      - generic [ref=e163]:
+        - generic [ref=e164]:
+          - img [ref=e166]
+          - heading "Reformas" [level=3] [ref=e168]
+          - paragraph [ref=e169]: Revitalize seus estofados com nova espuma, tecido e acabamento. Seu sofá favorito com aparência e conforto renovados, como se fosse novo.
+        - generic [ref=e170]:
+          - img [ref=e172]
+          - heading "Sob medida" [level=3] [ref=e174]
+          - paragraph [ref=e175]: Criamos o estofado exato para o seu espaço. Dimensões, formatos e configurações desenvolvidos exclusivamente para a sua necessidade.
+        - generic [ref=e176]:
+          - img [ref=e178]
+          - heading "Personalização" [level=3] [ref=e180]
+          - paragraph [ref=e181]: Escolha tecido, cor, modelo e acabamento. Do estilo contemporâneo ao clássico — cada detalhe feito conforme o seu gosto.
+  - region "Visite-nos ou entre em contato" [ref=e182]:
+    - generic [ref=e184]:
+      - generic [ref=e185]:
+        - generic [ref=e186]:
+          - generic [ref=e187]: Fale conosco
+          - heading "Visite-nos ou entre em contato" [level=2] [ref=e188]
+          - paragraph [ref=e189]: Estamos em Nova Granada/SP, prontos para atendê-lo pessoalmente ou pelo WhatsApp.
+        - generic [ref=e190]:
+          - generic [ref=e191]:
+            - img [ref=e193]
+            - generic [ref=e195]:
+              - generic [ref=e196]: Endereço
+              - paragraph [ref=e197]:
+                - text: Rua Amid Charaf Bdine, 698 — Centro
+                - text: Nova Granada/SP — CEP 15440-017
+          - generic [ref=e198]:
+            - img [ref=e200]
+            - generic [ref=e202]:
+              - generic [ref=e203]: E-mail
+              - paragraph [ref=e204]:
+                - link "carlos_projetistang@icloud.com" [ref=e205] [cursor=pointer]:
+                  - /url: mailto:carlos_projetistang@icloud.com
+          - generic [ref=e206]:
+            - img [ref=e208]
+            - generic [ref=e210]:
+              - generic [ref=e211]: Instagram
+              - generic [ref=e212]:
+                - link "@ carlosprojetistadecor" [ref=e213] [cursor=pointer]:
+                  - /url: https://www.instagram.com/carlosprojetistadecor
+                - link "@ carlosprojetista2018" [ref=e214] [cursor=pointer]:
+                  - /url: https://www.instagram.com/carlosprojetista2018
+                - link "@ carlospremierng" [ref=e215] [cursor=pointer]:
+                  - /url: https://www.instagram.com/carlospremierng
+        - generic [ref=e216]:
+          - heading "Horário de funcionamento" [level=3] [ref=e217]
+          - generic [ref=e218]:
+            - generic [ref=e219]: Segunda a sexta
+            - generic [ref=e220]: 08:00 – 18:00
+          - generic [ref=e221]:
+            - generic [ref=e222]: Intervalo de almoço
+            - generic [ref=e223]: 11:30 – 12:45
+          - generic [ref=e224]:
+            - generic [ref=e225]: Sábado
+            - generic [ref=e226]: 08:00 – 12:00
+          - generic [ref=e227]:
+            - generic [ref=e228]: Domingo
+            - generic [ref=e229]: Fechado
+      - iframe [ref=e231]
+  - contentinfo [ref=e232]:
+    - generic [ref=e233]:
+      - generic [ref=e234]:
+        - generic [ref=e235]:
+          - generic [ref=e236]:
+            - img "Logo Carlos Projetista" [ref=e237]
+            - generic [ref=e238]: Carlos Projetista
+          - paragraph [ref=e239]: Indústria e comércio de estofados em Nova Granada/SP. Tradição, qualidade e durabilidade desde 2013.
+          - paragraph [ref=e240]: "CNPJ: 27.629.754/0001-61"
+        - navigation "Links de navegação" [ref=e241]:
+          - heading "Navegação" [level=4] [ref=e242]
+          - list [ref=e243]:
+            - listitem [ref=e244]:
+              - link "Sobre nós" [ref=e245] [cursor=pointer]:
+                - /url: "#sobre"
+            - listitem [ref=e246]:
+              - link "Linhas de produtos" [ref=e247] [cursor=pointer]:
+                - /url: "#linhas"
+            - listitem [ref=e248]:
+              - link "Serviços" [ref=e249] [cursor=pointer]:
+                - /url: "#servicos"
+            - listitem [ref=e250]:
+              - link "Contato" [ref=e251] [cursor=pointer]:
+                - /url: "#contato"
+            - listitem [ref=e252]:
+              - link "Vitrine" [ref=e253] [cursor=pointer]:
+                - /url: ./vitrine.html
+        - generic [ref=e254]:
+          - heading "Serviços" [level=4] [ref=e255]
+          - list [ref=e256]:
+            - listitem [ref=e257]:
+              - link "Reformas" [ref=e258] [cursor=pointer]:
+                - /url: "#servicos"
+            - listitem [ref=e259]:
+              - link "Sob medida" [ref=e260] [cursor=pointer]:
+                - /url: "#servicos"
+            - listitem [ref=e261]:
+              - link "Personalização" [ref=e262] [cursor=pointer]:
+                - /url: "#servicos"
+            - listitem [ref=e263]:
+              - link "Solicitar orçamento" [ref=e264] [cursor=pointer]:
+                - /url: https://wa.me/5517XXXXXXXXX
+      - generic [ref=e266]:
+        - generic [ref=e267]: © 2025 Carlos Projetista. Todos os direitos reservados.
+        - generic [ref=e268]: Nova Granada/SP
+  - link "Fale conosco pelo WhatsApp" [ref=e269] [cursor=pointer]:
+    - /url: https://wa.me/5517XXXXXXXXX
+    - img [ref=e270]
+  - link "Desenvolvido por MonteSite" [ref=e275] [cursor=pointer]:
+    - /url: https://lp.montesite.com.br/
